@@ -319,7 +319,9 @@ function endRound(won) {
   form.hidden = true;
   result.hidden = false;
   resultKicker.textContent = won ? 'NICE WORK' : 'ROUND OVER';
-  resultTitle.textContent = won ? 'Congratulations!!😁' : 'Try again!!!🥲';
+  resultTitle.textContent = won
+    ? `You got it in ${guesses} ${guesses === 1 ? 'guess' : 'guesses'}!`
+    : 'Try again!!!🥲';
   resultCopy.textContent = won
     ? `The answer was ${country.name}. Ready for another round?`
     : `The answer was ${country.name}. Want to try another country?`;
